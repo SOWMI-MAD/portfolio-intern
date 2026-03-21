@@ -208,23 +208,80 @@ a:hover {
 
 /* ===== Hero Section ===== */
 .hero {
-    min-height: 80vh;
+    min-height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: radial-gradient(circle at top left, #2f2c86 0%, #171f38 45%, #0e1428 100%);
-    color: #f8f9ff;
-    padding: 0 1rem;
+    background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
 }
 
 .hero-content {
-    max-width: 850px;
-    margin: 0 auto;
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.hero-visual {
+    position: relative;
+    height: 500px;
+    display: flex;
     align-items: center;
-    text-align: center;
+    justify-content: center;
+}
+
+.floating-shapes {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(102, 126, 234, 0.3), rgba(118, 75, 162, 0.3));
+    backdrop-filter: blur(10px);
+    animation: float 6s ease-in-out infinite;
+}
+
+.shape-1 {
+    width: 200px;
+    height: 200px;
+    top: 10%;
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.shape-2 {
+    width: 150px;
+    height: 150px;
+    top: 50%;
+    right: 10%;
+    animation-delay: 2s;
+}
+
+.shape-3 {
+    width: 100px;
+    height: 100px;
+    bottom: 20%;
+    left: 50%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
 }
 
 .small-intro {
@@ -236,14 +293,18 @@ a:hover {
 }
 
 .hero-title {
-    font-size: 3.2rem;
+    font-size: 3.5rem;
     margin-bottom: 0.5rem;
     color: #ffffff;
     line-height: 1.1;
+    background: linear-gradient(45deg, #ffffff, #c6d2ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 .hero-subtitle {
-    font-size: 1.6rem;
+    font-size: 1.8rem;
     margin-bottom: 1rem;
     color: #c6d2ff;
     font-weight: 600;
@@ -252,49 +313,72 @@ a:hover {
 .hero-description {
     font-size: 1.05rem;
     color: #d6e0ff;
-    max-width: 680px;
-    margin: 0 auto 1.9rem;
+    max-width: 500px;
+    margin: 0 0 1.9rem;
     line-height: 1.65;
 }
 
 .hero-social-links {
     display: flex;
-    justify-content: center;
     gap: 1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
 }
 
 .hero-social-links .social-link {
     color: #c9d7ff;
     text-decoration: none;
-    padding: 0.45rem 0.8rem;
+    padding: 0.6rem 1rem;
     border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 8px;
+    border-radius: 25px;
     font-size: 0.95rem;
-    transition: 0.2s;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
 }
 
 .hero-social-links .social-link:hover {
-    background: rgba(255,255,255,0.08);
-    border-color: rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.5);
     color: #ffffff;
+    transform: translateY(-2px);
 }
 
 .hero-cta {
     display: flex;
-    justify-content: center;
-    gap: 0.9rem;
+    gap: 1rem;
 }
 
 .hero-cta .btn-primary {
-    background: linear-gradient(90deg, #5f71ff, #7a52f8);
+    background: linear-gradient(45deg, #667eea, #764ba2);
     color: white;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.hero-cta .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
 }
 
 .hero-cta .btn-secondary {
     color: white;
-    border: 1px solid rgba(255,255,255,0.45);
-    background: rgba(255,255,255,0.12);
+    border: 2px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.1);
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.hero-cta .btn-secondary:hover {
+    background: rgba(255,255,255,0.2);
+    border-color: rgba(255,255,255,0.8);
+    transform: translateY(-3px);
 }
 
 
@@ -311,21 +395,30 @@ a:hover {
 }
 
 .work-card {
-    background: white;
-    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
     overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    transition: all 0.3s ease;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
 }
 
 .work-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow);
+    transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
 .work-image {
     width: 100%;
     height: 200px;
+    transition: transform 0.4s ease;
+}
+
+.work-card:hover .work-image {
+    transform: scale(1.05);
 }
 
 .work-card > h3,

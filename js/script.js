@@ -148,6 +148,20 @@ window.addEventListener('load', () => {
     }
 });
 
+// Cursor parallax effect
+document.addEventListener('mousemove', (e) => {
+    const shapes = document.querySelectorAll('.shape');
+    const mouseX = e.clientX / window.innerWidth;
+    const mouseY = e.clientY / window.innerHeight;
+
+    shapes.forEach((shape, index) => {
+        const speed = (index + 1) * 0.5;
+        const x = (mouseX - 0.5) * speed * 100;
+        const y = (mouseY - 0.5) * speed * 100;
+        shape.style.transform = `translate(${x}px, ${y}px)`;
+    });
+});
+
 // Scroll reveal for sections
 const scrollReveal = () => {
     const sections = document.querySelectorAll('section');
