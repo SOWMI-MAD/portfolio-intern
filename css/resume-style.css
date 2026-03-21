@@ -1,0 +1,319 @@
+/* ===== Resume Styles ===== */
+
+.resume-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.download-section {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.download-section .btn {
+    font-size: 1.1rem;
+    padding: 15px 35px;
+}
+
+.resume-content {
+    background: white;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    line-height: 1.8;
+}
+
+/* ===== Resume Header ===== */
+.resume-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--primary);
+}
+
+.resume-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.75rem;
+    color: var(--text-dark);
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+.contact-info a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    color: var(--primary-dark);
+}
+
+/* ===== Resume Sections ===== */
+.resume-section {
+    margin-bottom: 2.5rem;
+}
+
+.resume-section h2 {
+    font-size: 1.4rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.resume-section p {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+/* ===== Resume Items ===== */
+.resume-item {
+    margin-bottom: 1.75rem;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.resume-item h3 {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin: 0;
+    margin-bottom: 0.25rem;
+}
+
+.date {
+    background: var(--bg-light);
+    color: var(--primary);
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.institution {
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.detail {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ===== Lists ===== */
+.project-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 1rem 0;
+}
+
+.project-list li {
+    padding: 0.5rem 0;
+    padding-left: 1.75rem;
+    position: relative;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.project-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ===== Skills Grid ===== */
+.skills-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.skill-group {
+    background: var(--bg-light);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+}
+
+.skill-group h4 {
+    color: var(--primary);
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+    margin-top: 0;
+}
+
+.skill-group p {
+    color: var(--text-dark);
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ===== Certifications Grid ===== */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.cert-item {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05), rgba(118, 75, 162, 0.05));
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-top: 3px solid var(--primary);
+    text-align: center;
+}
+
+.cert-item h4 {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.cert-item p {
+    color: var(--primary);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* ===== Additional Info ===== */
+.additional-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.info-item {
+    padding: 1rem;
+    background: var(--bg-light);
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.info-item strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Print Styles ===== */
+@media print {
+    body {
+        background: white;
+    }
+
+    .navbar,
+    .footer,
+    .download-section {
+        display: none !important;
+    }
+
+    .resume-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .resume-content {
+        padding: 0;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .resume-section h2 {
+        page-break-after: avoid;
+    }
+
+    .resume-item {
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: var(--primary);
+        text-decoration: underline;
+    }
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px) {
+    .resume-content {
+        padding: 1.5rem;
+    }
+
+    .resume-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .item-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .date,
+    .badge {
+        margin-top: 0.5rem;
+    }
+
+    .skills-row,
+    .cert-grid,
+    .additional-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .resume-content {
+        padding: 1rem;
+    }
+
+    .resume-section h2 {
+        font-size: 1.2rem;
+    }
+
+    .resume-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .contact-info {
+        font-size: 0.85rem;
+    }
+}
