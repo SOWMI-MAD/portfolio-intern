@@ -253,6 +253,29 @@ a:hover {
     line-height: 1.65;
 }
 
+.hero-social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-social-links .social-link {
+    color: #c9d7ff;
+    text-decoration: none;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.hero-social-links .social-link:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.45);
+    color: #ffffff;
+}
+
 .hero-cta {
     display: flex;
     justify-content: center;
