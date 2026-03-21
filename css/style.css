@@ -208,43 +208,68 @@ a:hover {
 
 /* ===== Hero Section ===== */
 .hero {
-    padding: 100px 0;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
-    min-height: 600px;
+    min-height: 80vh;
     display: flex;
     align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at top left, #2f2c86 0%, #171f38 45%, #0e1428 100%);
+    color: #f8f9ff;
+    padding: 0 1rem;
 }
 
 .hero-content {
-    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.small-intro {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7f99ff;
+    margin-bottom: 0.75rem;
 }
 
 .hero-title {
-    font-size: 3.5rem;
-    color: var(--text-dark);
-    margin-bottom: 1rem;
-    line-height: 1.2;
+    font-size: 3.2rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+    line-height: 1.1;
 }
 
 .hero-subtitle {
-    font-size: 1.5rem;
-    color: var(--primary);
+    font-size: 1.6rem;
     margin-bottom: 1rem;
+    color: #c6d2ff;
     font-weight: 600;
 }
 
 .hero-description {
-    font-size: 1.1rem;
-    color: var(--text-light);
-    max-width: 600px;
-    margin: 0 auto 2rem;
+    font-size: 1.05rem;
+    color: #d6e0ff;
+    max-width: 680px;
+    margin: 0 auto 1.9rem;
+    line-height: 1.65;
 }
 
 .hero-cta {
     display: flex;
-    gap: 1rem;
     justify-content: center;
+    gap: 0.9rem;
 }
+
+.hero-cta .btn-primary {
+    background: linear-gradient(90deg, #5f71ff, #7a52f8);
+    color: white;
+}
+
+.hero-cta .btn-secondary {
+    color: white;
+    border: 1px solid rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.12);
+}
+
 
 /* ===== Featured Work ===== */
 .featured-work {
