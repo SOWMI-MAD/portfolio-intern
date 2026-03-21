@@ -9,12 +9,27 @@ document.querySelectorAll('nav a').forEach(anchor => {
                 behavior: 'smooth'
             });
         }
+        // Close mobile menu after clicking a link
+        const navUl = document.querySelector('nav ul');
+        const hamburger = document.querySelector('.hamburger');
+        if (navUl.classList.contains('active')) {
+            navUl.classList.remove('active');
+            hamburger.classList.remove('active');
+        }
     });
 });
 
-// Add some interactive effects
+// Hamburger menu toggle
 document.addEventListener('DOMContentLoaded', function() {
-    // Animate skill categories on scroll
+    const hamburger = document.querySelector('.hamburger');
+    const navUl = document.querySelector('nav ul');
+
+    hamburger.addEventListener('click', function() {
+        navUl.classList.toggle('active');
+        hamburger.classList.toggle('active');
+    });
+
+    // Add some interactive effects
     const observerOptions = {
         threshold: 0.1,
         rootMargin: '0px 0px -50px 0px'
