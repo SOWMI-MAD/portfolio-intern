@@ -11,8 +11,8 @@
 
 // ──────── Configuration ────────
 // Replace these with your Supabase project credentials
-const SUPABASE_URL = 'https://your-project.supabase.co';
-const SUPABASE_ANON_KEY = 'your-anon-key';
+const SUPABASE_URL = 'https://pbuqgpumvnvpwwxzxkpj.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBidXFncHVtdm52cHd3eHp4a3BqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQyNDc0NTksImV4cCI6MjA4OTgyMzQ1OX0.Iy3CuN8opg8ngMQ7T9mHoZ7jY6-XflRtDjmwAuMKq00'
 
 // ──────── Initialize Supabase Client ────────
 // The supabase-js library is loaded via CDN in the HTML
