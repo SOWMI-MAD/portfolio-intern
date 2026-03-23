@@ -1,0 +1,12 @@
+# Netlify Configuration
+# No build step needed — this is a static site
+
+[build]
+  publish = "./"
+
+# Redirect all 404s to index.html for SPA-like behavior
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  conditions = {Role = ["admin"]}
